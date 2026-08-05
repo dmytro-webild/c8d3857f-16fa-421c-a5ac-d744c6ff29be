@@ -2,47 +2,28 @@
 // file as the canonical source for the "hero" section.
 
 import React from 'react';
-import HeroBillboardTiltedCarousel from '@/components/sections/hero/HeroBillboardTiltedCarousel';
+import HeroBillboardCarousel from '@/components/sections/hero/HeroBillboardCarousel';
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 
 export default function HeroSection(): React.JSX.Element {
   return (
     <div id="hero" data-section="hero">
         <SectionErrorBoundary name="hero">
-              <HeroBillboardTiltedCarousel
-          tag="Expert Cleaning Services"
-          title="Making Your Home Shine Again"
-          description="Professional, reliable, and thorough home cleaning services that you can trust. Let Cynthia's Shine bring the sparkle back to your living space."
-          primaryButton={{
+              <HeroBillboardCarousel
+        tag="Expert Cleaning Services"
+        title="Making Your Home Shine Again"
+        description="Professional, reliable, and thorough home cleaning services that you can trust. Let Cynthia's Shine bring the sparkle back to your living space."
+        primaryButton={{
             text: "Get a Quote",
             href: "#contact",
           }}
-          secondaryButton={{
+        secondaryButton={{
             text: "Our Services",
             href: "#services",
           }}
-          items={[
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/happy-young-woman-cleaning-with-spray-using-squeegee-wash-mirror-bathroom-cute-blonde-girl-wearing-yellow-protective-glove-working-home-housework-housekeeping-concept_132072-13112.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/joyful-woman-playing-mop-as-guitar-standing-house-near-sofa_23-2148222240.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/front-view-woman-cleaning-home_23-2120423342.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/woman-cleaning-her-home_23-2148118470.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/smiley-woman-cleaning-table_23-2148462010.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/pretty-housewife-cleaning-furniture-with-rag_1398-4312.jpg",
-            },
-          ]}
-          textAnimation="slide-up"
-        />
+        items={[{"imageSrc":"https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&q=80&w=1200"},{"imageSrc":"https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&q=80&w=1200"},{"imageSrc":"https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=1200"},{"imageSrc":"https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&q=80&w=1200"},{"imageSrc":"https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&q=80&w=1200"},{"imageSrc":"https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&q=80&w=1200"}]}
+        textAnimation="slide-up"
+      />
         </SectionErrorBoundary>
       </div>
   );
