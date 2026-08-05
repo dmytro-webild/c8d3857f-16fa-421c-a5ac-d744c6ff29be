@@ -15,7 +15,7 @@ export default function MetricsSection(): React.JSX.Element {
           description="We are proud of the shine we've delivered across our community."
           metrics={[
             {
-              value: "1500+",
+              value: "1200+",
               description: "Homes Cleaned",
             },
             {
@@ -23,7 +23,7 @@ export default function MetricsSection(): React.JSX.Element {
               description: "Customer Satisfaction",
             },
             {
-              value: "5",
+              value: "2",
               description: "Years of Experience",
             },
           ]}
