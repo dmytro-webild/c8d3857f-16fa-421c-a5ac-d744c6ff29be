@@ -14,11 +14,11 @@ export default function ContactSection(): React.JSX.Element {
           text="Ready for a sparkling clean home? Let's get started today."
           primaryButton={{
             text: "Book My Clean",
-            href: "mailto:hello@cynthiasshine.com",
+            href: "csavage0302@gmail.com",
           }}
           secondaryButton={{
             text: "Call Us",
-            href: "tel:222-0123",
+            href: "tel:7653700348",
           }}
           textAnimation="slide-up"
         />
