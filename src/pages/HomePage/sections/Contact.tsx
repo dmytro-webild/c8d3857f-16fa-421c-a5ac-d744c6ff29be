@@ -18,7 +18,7 @@ export default function ContactSection(): React.JSX.Element {
           }}
           secondaryButton={{
             text: "Call Us",
-            href: "tel:555-0123",
+            href: "tel:222-0123",
           }}
           textAnimation="slide-up"
         />
