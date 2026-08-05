@@ -23,8 +23,8 @@ export default function MetricsSection(): React.JSX.Element {
               description: "Customer Satisfaction",
             },
             {
-              value: "2",
-              description: "Years of Experience",
+              value: "2 Years",
+              description: "of Experience",
             },
           ]}
           textAnimation="slide-up"
