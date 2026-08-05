@@ -23,19 +23,19 @@ export default function HeroSection(): React.JSX.Element {
           }}
           items={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/happy-young-woman-cleaning-with-spray-using-squeegee-wash-mirror-bathroom-cute-blonde-girl-wearing-yellow-protective-glove-working-home-housework-housekeeping-concept_132075-13115.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/happy-young-woman-cleaning-with-spray-using-squeegee-wash-mirror-bathroom-cute-blonde-girl-wearing-yellow-protective-glove-working-home-housework-housekeeping-concept_132072-13112.jpg",
             },
             {
               imageSrc: "http://img.b2bpic.net/free-photo/joyful-woman-playing-mop-as-guitar-standing-house-near-sofa_23-2148222240.jpg",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/front-view-woman-cleaning-home_23-2150453345.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/front-view-woman-cleaning-home_23-2120423342.jpg",
             },
             {
               imageSrc: "http://img.b2bpic.net/free-photo/woman-cleaning-her-home_23-2148118470.jpg",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/smiley-woman-cleaning-table_23-2148465010.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiley-woman-cleaning-table_23-2148462010.jpg",
             },
             {
               imageSrc: "http://img.b2bpic.net/free-photo/pretty-housewife-cleaning-furniture-with-rag_1398-4312.jpg",
